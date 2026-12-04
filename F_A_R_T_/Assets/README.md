@@ -4,39 +4,31 @@
 ---
 ## How It Works / 動作概要
 
-This mod adds beautifully immersive fart technology
-to various player actions.
+This mod adds fart sounds to various player actions.
+The sounds are synchronized in multiplayer,
+and Huntsmen nearby will investigate them.
 
-Fully multiplayer synchronized,
-and yes — enemies can hear everything.
-
-**Huntsmen can and will investigate suspicious ass activity.**
-
-プレイヤーの各種アクションに応じて、
-音色豊かな放屁機能を提供します。
-
-マルチプレイ完全対応で、
-もちろん敵にだって聞こえています。
-
-**ハンターはあなたの放屁を確実に仕留めます。**
+プレイヤーの各種アクションに、おなら音（ガス噴射音）を追加するMODです。
+音はマルチプレイで同期され、
+近くのHuntsman（ハンター）が調べに来ます。
 
 ---
 
 ## FEATURES / 主な機能
 
-- Adds fart events to multiple player actions
-- Individual fart chance settings per action
-- Huntsmen investigate suspicious fart activity
+- Adds fart sounds to multiple player actions
+- Individual chance settings per action
+- Huntsmen investigate the sounds
 - Multiplayer compatible
 - Randomized pitch variation
-- Custom MP3 replacement support (local playback only)
+- Custom MP3 support (local playback only)
 
-- プレイヤーの各種アクション時に放屁を追加
+- プレイヤーの各種アクションにガス噴射音を追加
 - アクションごとに発生率を設定可能
-- ハンターが放屁を入念にチェックしています
-- **マルチプレイ対応**
-- ランダム音程変化機能付き
-- 放屁音MP3の差し替えに対応（ローカル再生のみ）
+- 音を聞いたHuntsmanが調べに来る
+- マルチプレイ対応
+- 音程のランダム変化
+- MP3による音声の追加・差し替えに対応（ローカル再生のみ）
 
 ---
 
@@ -48,114 +40,137 @@ and yes — enemies can hear everything.
 - Sprint
 - Crouch
 
-Each action supports:
-- Enable / Disable
-- Individual fart chance settings (0%–100%)
-Fart trigger rates are based on each player's own config.
+Each action can be enabled or disabled,
+with its own chance setting (0% - 100%).
+Each player's own config decides their chance.
 
-So if you wish to become
-a permanent biological warfare unit,
-the choice is yours.
-**(We are not responsible for lost friendships.)**
-
-- 転倒
+- タンブル
 - ジャンプ
 - スライディング
 - ダッシュ
 - しゃがみ
 
-それぞれに有効/無効、
-抽選確率（0%~100%）を設定可能です。
-また、放屁抽選率は各プレイヤーの設定値を使用します。
-俺は放屁マンになりたい！という者は望むままに。
-**（友人を失っても責任は負いかねます）**
+アクションごとに有効/無効と発生率（0% - 100%）を設定できます。
+発生率は、各プレイヤー自身の設定値が使われます。
+
+---
+
+## FART DASH / ガス噴射ダッシュ
+
+A fart can give you a push of thrust.
+For Tumble, Jump, Sliding and Crouch it points upward, and leans toward the way you are moving.
+Without horizontal movement, it goes straight up.
+Sprint only pushes you the way you are going, without lifting you.
+**FartDash** can be switched for each action:
+Tumble, Jump, Sliding, Sprint, Crouch.
+All of them are on by default.
+Tumbling while standing still gives you a smaller hop.
+Only your own actions trigger it.
+Being knocked down by enemies does not.
+Each player chooses their own settings.
+
+ガスが噴射されると、推力がかかります。
+タンブル・ジャンプ・スライディング・しゃがみは、基本は上向きで、移動中は移動している方向へ傾きます。
+前後左右の移動がないときは、真上だけです。
+ダッシュ（走り）は浮かず、進んでいる方向へだけ加速します。
+アクション（タンブル・ジャンプ・スライディング・ダッシュ・しゃがみ）ごとに
+**FartDash** を切り替えられます。
+初期値はすべてオンです。
+停止中のタンブルは、浮き方が小さめになります。
+発動するのは自分の操作による動作だけです。
+敵に倒されたときは発動しません。
+設定はプレイヤーごとです。
+
+- FartDash (in each action section, default: on)
+Use the dash for that action. The action's fart must also be enabled.
+そのアクションでダッシュを使います。そのアクションのガス噴射音も有効にする必要があります。
+
+- Dash Enabled (default: on)
+Master switch for all dashes
+ダッシュ全体の有効/無効
+
+- DashRate (default: 70%)
+Chance that a fart also gives a dash, shared by all actions
+ガス噴射のうちダッシュが発動する割合（全アクション共通）
+
+- MinForce / MaxForce (default: 5 / 10)
+Random strength range
+推力の抽選幅
+
+- JackpotRate (default: 5%)
+Chance that a dash is a very strong one (strength 15)
+ダッシュのうち強い噴射（推力15）になる割合
 
 ---
 
 ## CONFIG / 設定
 
 All settings can be configured through the in-game MODS config menu.
-各種設定はゲーム内の「MODS」コンフィグから変更可能です。
+各種設定はゲーム内の「MODS」コンフィグから変更できます。
 
 - Volume (0% - 100%)
 Fart volume
-放屁音量
+ガス噴射音の音量
 
 - Enabled
 Enable / Disable per action
-アクション別の有効/無効
+アクションごとの有効/無効
 
 - FartRate (0% - 100%)
-Fart trigger chance per action
-アクション別の放屁発生率
+Fart chance per action
+アクションごとの発生率
 
 - RandomPitchEnabled
 Enable random pitch variation
-音程変化機能の有効/無効
+音程のランダム変化の有効/無効
 
-- PitchVariation (0% - 100%)
+- PitchVariation (0.0 - 1.0)
 Pitch variation range
-音程変化幅
+音程の変化幅
 
 ---
 
 ## MULTIPLAYER / マルチプレイ
 
-This mod is fully multiplayer compatible.
-All fart events are synchronized through REPOLib.
-*(Yes. These are actual fart packets.)*
+This mod is multiplayer compatible.
+Fart events are synchronized through REPOLib.
+For consistent audio, installation on both host and clients is recommended.
 
-For best audio consistency,
-installation on both host and client is recommended.
-
-このMODはマルチプレイ対応です。
-すべての放屁イベントは同期的に管理されます。
-*（ワオ、これがおならパケットね）*
-
-音声同期の関係上、
-ホスト・クライアント双方への導入を推奨します。
+このMODはマルチプレイに対応しています。
+ガス噴射のイベントは、REPOLibを通じて同期されます。
+音声をそろえるため、ホストとクライアントの両方への導入を推奨します。
 
 ---
 
-## CUSTOM SOUNDS / 音声差し替え
+## CUSTOM SOUNDS / 音声の追加・差し替え
 
-Simply place your own .mp3 files next to the DLL
-to use custom fart sounds.
+Place your own .mp3 files next to the DLL
+to use custom sounds.
+Audio files are played locally only.
 
-Note:
-Audio files themselves are played locally only.
-
-DLLと同じ場所に mp3 を置くだけで、
-放屁音を自由に差し替え可能です。
-※ 音声ファイルはローカル再生です。
+DLLと同じ場所にmp3ファイルを置くと、独自の音声を使えます。
+音声ファイルはローカル再生です。
 
 ### Examples / 配置例
 
 ```txt
-plugins/F.A.R.T/
-    F.A.R.T.dll
-    ultra_fart.mp3
-    wet_one.mp3
-    tactical_assault.mp3
+plugins/HalHally-F_A_R_T_/
+    F_A_R_T_.dll
+    custom_sound1.mp3
+    custom_sound2.mp3
 ```
 
 ---
 
-## WARNING / 注意事項
+## NOTES / 注意事項
 
-This mod may:
-- Completely destroy stealth gameplay
-- Reveal your exact location
-- Cause Huntsmen to aggressively investigate your ass
-- Expose your fart crimes to friends
-- Create clips humanity was never meant to witness
+- The sounds can make stealth play harder
+- Your position may be revealed to enemies and other players
+- Huntsmen will investigate nearby sounds
 
-本MODは以下の危険を伴います。
-- ステルスゲーム性の崩壊
-- プレイヤーの位置バレ
-- 友人への放屁バレ
-- ハンターはあなたの放屁を見逃しません
-- この世の終わりみたいなクリップの大量生産
+- ステルスプレイが難しくなる場合があります
+- 音で敵や他のプレイヤーに位置が伝わります
+- 近くで音が鳴ると、Huntsmanが調べに来ます
 
 ---
 

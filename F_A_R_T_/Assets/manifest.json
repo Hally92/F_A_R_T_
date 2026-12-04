@@ -1,12 +1,12 @@
 {
     "name": "F_A_R_T_",
-    "version_number": "1.0.3",
+    "version_number": "1.1.0",
     "website_url": "https://github.com/Hally92/F_A_R_T_",
     "description": "Multiplayer fart mod with Huntsman detection / 敵にも聞こえる放屁MOD",
     "dependencies": [
         "BepInEx-BepInExPack-5.4.2305",
-        "nickklmao-MenuLib-2.5.3",
-        "nickklmao-REPOConfig-1.2.6",
-        "Zehs-REPOLib-4.0.3"
+        "REPOModding-MenuLib-2.6.3",
+        "REPOModding-REPOConfig-1.3.0",
+        "Zehs-REPOLib-4.5.1"
     ]
 }
